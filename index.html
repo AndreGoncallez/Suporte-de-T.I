@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal de Suporte em T.I. - Sistema FIEC</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-container">
+            <div class="logo">
+                <i class="fas fa-laptop-code"></i>
+                <span>Portal de Suporte T.I.</span>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="#home" class="nav-link active">Início</a></li>
+                    <li><a href="#installers" class="nav-link">Instaladores</a></li>
+                    <li><a href="#scripts" class="nav-link">Scripts</a></li>
+                    <li><a href="#documentation" class="nav-link">Documentação</a></li>
+                    <li><a href="#systems" class="nav-link">Sistemas</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <div class="search-container">
+                    <input type="text" id="global-search" placeholder="Buscar arquivos, softwares, scripts...">
+                    <i class="fas fa-search"></i>
+                </div>
+                <div class="user-menu">
+                    <button class="user-btn">
+                        <i class="fas fa-user"></i>
+                        <span>Usuário</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Welcome Section -->
+        <section id="home" class="section active">
+            <div class="container">
+                <div class="welcome-banner">
+                    <h1>Bem-vindo ao Portal de Suporte em T.I.</h1>
+                    <p>Centralize todos os recursos de tecnologia da informação em um só lugar</p>
+                </div>
+
+                <!-- Quick Access Cards -->
+                <div class="quick-access">
+                    <div class="card" data-section="installers">
+                        <div class="card-icon">
+                            <i class="fas fa-download"></i>
+                        </div>
+                        <h3>Instaladores & Softwares</h3>
+                        <p>Acesso rápido a todos os instaladores e softwares da empresa</p>
+                        <div class="card-stats">
+                            <span><i class="fas fa-file"></i> 45 arquivos</span>
+                        </div>
+                    </div>
+
+                    <div class="card" data-section="scripts">
+                        <div class="card-icon">
+                            <i class="fas fa-terminal"></i>
+                        </div>
+                        <h3>Scripts de Automação</h3>
+                        <p>Scripts para automação de tarefas e manutenção</p>
+                        <div class="card-stats">
+                            <span><i class="fas fa-file-code"></i> 23 scripts</span>
+                        </div>
+                    </div>
+
+                    <div class="card" data-section="documentation">
+                        <div class="card-icon">
+                            <i class="fas fa-book"></i>
+                        </div>
+                        <h3>Documentação</h3>
+                        <p>Manuais, guias e documentação técnica</p>
+                        <div class="card-stats">
+                            <span><i class="fas fa-file-alt"></i> 67 documentos</span>
+                        </div>
+                    </div>
+
+                    <div class="card" data-section="systems">
+                        <div class="card-icon">
+                            <i class="fas fa-link"></i>
+                        </div>
+                        <h3>Links dos Sistemas</h3>
+                        <p>Acesso direto aos sistemas da empresa</p>
+                        <div class="card-stats">
+                            <span><i class="fas fa-external-link-alt"></i> 12 sistemas</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Recent Activity -->
+                <div class="recent-activity">
+                    <h2>Atividade Recente</h2>
+                    <div class="activity-list">
+                        <div class="activity-item">
+                            <i class="fas fa-download text-success"></i>
+                            <div class="activity-content">
+                                <span class="activity-title">SophosSetup.exe baixado</span>
+                                <span class="activity-time">Há 2 horas</span>
+                            </div>
+                        </div>
+                        <div class="activity-item">
+                            <i class="fas fa-file-code text-info"></i>
+                            <div class="activity-content">
+                                <span class="activity-title">Script resetar_senha.bat executado</span>
+                                <span class="activity-time">Há 4 horas</span>
+                            </div>
+                        </div>
+                        <div class="activity-item">
+                            <i class="fas fa-book text-warning"></i>
+                            <div class="activity-content">
+                                <span class="activity-title">Manual HP ProBook consultado</span>
+                                <span class="activity-time">Ontem</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Installers Section -->
+        <section id="installers" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Instaladores & Softwares</h2>
+                    <div class="section-actions">
+                        <button class="btn btn-primary">
+                            <i class="fas fa-upload"></i> Upload
+                        </button>
+                        <button class="btn btn-secondary">
+                            <i class="fas fa-filter"></i> Filtrar
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Category Tabs -->
+                <div class="category-tabs">
+                    <button class="tab-btn active" data-category="all">Todos</button>
+                    <button class="tab-btn" data-category="antivirus">Antivírus</button>
+                    <button class="tab-btn" data-category="remote">Acesso Remoto</button>
+                    <button class="tab-btn" data-category="drivers">Drivers</button>
+                    <button class="tab-btn" data-category="office">Office</button>
+                </div>
+
+                <!-- File Grid -->
+                <div class="file-grid">
+                    <div class="file-item" data-category="antivirus">
+                        <div class="file-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <div class="file-info">
+                            <h4>SophosSetup.exe</h4>
+                            <p>Antivírus Sophos</p>
+                            <div class="file-meta">
+                                <span class="file-size">45.2 MB</span>
+                                <span class="file-date">15/01/2024</span>
+                            </div>
+                        </div>
+                        <div class="file-actions">
+                            <button class="btn-icon" title="Download">
+                                <i class="fas fa-download"></i>
+                            </button>
+                            <button class="btn-icon" title="Informações">
+                                <i class="fas fa-info-circle"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="file-item" data-category="remote">
+                        <div class="file-icon">
+                            <i class="fas fa-desktop"></i>
+                        </div>
+                        <div class="file-info">
+                            <h4>AnyDesk.exe</h4>
+                            <p>Software de Acesso Remoto</p>
+                            <div class="file-meta">
+                                <span class="file-size">12.8 MB</span>
+                                <span class="file-date">10/01/2024</span>
+                            </div>
+                        </div>
+                        <div class="file-actions">
+                            <button class="btn-icon" title="Download">
+                                <i class="fas fa-download"></i>
+                            </button>
+                            <button class="btn-icon" title="Informações">
+                                <i class="fas fa-info-circle"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="file-item" data-category="drivers">
+                        <div class="file-icon">
+                            <i class="fas fa-microchip"></i>
+                        </div>
+                        <div class="file-info">
+                            <h4>HP_Drivers_Pack.zip</h4>
+                            <p>Drivers HP ProBook</p>
+                            <div class="file-meta">
+                                <span class="file-size">156.7 MB</span>
+                                <span class="file-date">08/01/2024</span>
+                            </div>
+                        </div>
+                        <div class="file-actions">
+                            <button class="btn-icon" title="Download">
+                                <i class="fas fa-download"></i>
+                            </button>
+                            <button class="btn-icon" title="Informações">
+                                <i class="fas fa-info-circle"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="file-item" data-category="drivers">
+                        <div class="file-icon">
+                            <i class="fas fa-microchip"></i>
+                        </div>
+                        <div class="file-info">
+                            <h4>Dell_Drivers_Pack.zip</h4>
+                            <p>Drivers Dell OptiPlex</p>
+                            <div class="file-meta">
+                                <span class="file-size">203.4 MB</span>
+                                <span class="file-date">05/01/2024</span>
+                            </div>
+                        </div>
+                        <div class="file-actions">
+                            <button class="btn-icon" title="Download">
+                                <i class="fas fa-download"></i>
+                            </button>
+                            <button class="btn-icon" title="Informações">
+                                <i class="fas fa-info-circle"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Scripts Section -->
+        <section id="scripts" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Scripts de Automação</h2>
+                    <div class="section-actions">
+                        <button class="btn btn-primary">
+                            <i class="fas fa-plus"></i> Novo Script
+                        </button>
+                    </div>
+                </div>
+
+                <div class="scripts-grid">
+                    <div class="script-item">
+                        <div class="script-header">
+                            <div class="script-icon">
+                                <i class="fas fa-key"></i>
+                            </div>
+                            <div class="script-info">
+                                <h4>resetar_senha.bat</h4>
+                                <p>Script para resetar senhas de usuários</p>
+                            </div>
+                        </div>
+                        <div class="script-description">
+                            <p>Automatiza o processo de reset de senhas no Active Directory</p>
+                        </div>
+                        <div class="script-actions">
+                            <button class="btn btn-sm btn-primary">
+                                <i class="fas fa-play"></i> Executar
+                            </button>
+                            <button class="btn btn-sm btn-secondary">
+                                <i class="fas fa-edit"></i> Editar
+                            </button>
+                            <button class="btn btn-sm btn-outline">
+                                <i class="fas fa-download"></i> Download
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="script-item">
+                        <div class="script-header">
+                            <div class="script-icon">
+                                <i class="fas fa-sync"></i>
+                            </div>
+                            <div class="script-info">
+                                <h4>backup_automatico.ps1</h4>
+                                <p>Script de backup automático</p>
+                            </div>
+                        </div>
+                        <div class="script-description">
+                            <p>Executa backup automático de arquivos importantes</p>
+                        </div>
+                        <div class="script-actions">
+                            <button class="btn btn-sm btn-primary">
+                                <i class="fas fa-play"></i> Executar
+                            </button>
+                            <button class="btn btn-sm btn-secondary">
+                                <i class="fas fa-edit"></i> Editar
+                            </button>
+                            <button class="btn btn-sm btn-outline">
+                                <i class="fas fa-download"></i> Download
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="script-item">
+                        <div class="script-header">
+                            <div class="script-icon">
+                                <i class="fas fa-network-wired"></i>
+                            </div>
+                            <div class="script-info">
+                                <h4>configurar_rede.bat</h4>
+                                <p>Configuração automática de rede</p>
+                            </div>
+                        </div>
+                        <div class="script-description">
+                            <p>Configura automaticamente as configurações de rede</p>
+                        </div>
+                        <div class="script-actions">
+                            <button class="btn btn-sm btn-primary">
+                                <i class="fas fa-play"></i> Executar
+                            </button>
+                            <button class="btn btn-sm btn-secondary">
+                                <i class="fas fa-edit"></i> Editar
+                            </button>
+                            <button class="btn btn-sm btn-outline">
+                                <i class="fas fa-download"></i> Download
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Documentation Section -->
+        <section id="documentation" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Documentação de Suporte</h2>
+                    <div class="section-actions">
+                        <button class="btn btn-primary">
+                            <i class="fas fa-plus"></i> Novo Documento
+                        </button>
+                    </div>
+                </div>
+
+                <div class="docs-categories">
+                    <div class="docs-category">
+                        <h3><i class="fas fa-laptop"></i> Manuais de Hardware</h3>
+                        <div class="docs-list">
+                            <div class="doc-item">
+                                <i class="fas fa-file-pdf"></i>
+                                <div class="doc-info">
+                                    <h4>Manual HP ProBook 450 G8</h4>
+                                    <p>Manual completo do notebook HP ProBook</p>
+                                </div>
+                                <button class="btn btn-sm btn-outline">
+                                    <i class="fas fa-eye"></i> Visualizar
+                                </button>
+                            </div>
+                            <div class="doc-item">
+                                <i class="fas fa-file-pdf"></i>
+                                <div class="doc-info">
+                                    <h4>Manual Dell OptiPlex 7090</h4>
+                                    <p>Manual do desktop Dell OptiPlex</p>
+                                </div>
+                                <button class="btn btn-sm btn-outline">
+                                    <i class="fas fa-eye"></i> Visualizar
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="docs-category">
+                        <h3><i class="fas fa-cog"></i> Guias de Configuração</h3>
+                        <div class="docs-list">
+                            <div class="doc-item">
+                                <i class="fas fa-file-alt"></i>
+                                <div class="doc-info">
+                                    <h4>Configuração de Email Corporativo</h4>
+                                    <p>Guia para configurar email no Outlook</p>
+                                </div>
+                                <button class="btn btn-sm btn-outline">
+                                    <i class="fas fa-eye"></i> Visualizar
+                                </button>
+                            </div>
+                            <div class="doc-item">
+                                <i class="fas fa-file-alt"></i>
+                                <div class="doc-info">
+                                    <h4>Configuração de VPN</h4>
+                                    <p>Como configurar e usar a VPN corporativa</p>
+                                </div>
+                                <button class="btn btn-sm btn-outline">
+                                    <i class="fas fa-eye"></i> Visualizar
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Systems Section -->
+        <section id="systems" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Links dos Sistemas</h2>
+                    <div class="section-actions">
+                        <button class="btn btn-primary">
+                            <i class="fas fa-plus"></i> Adicionar Link
+                        </button>
+                    </div>
+                </div>
+
+                <div class="systems-grid">
+                    <div class="system-item">
+                        <div class="system-icon">
+                            <i class="fas fa-globe"></i>
+                        </div>
+                        <div class="system-info">
+                            <h4>Sistema FIEC</h4>
+                            <p>Portal principal da Federação das Indústrias</p>
+                            <span class="system-url">https://www1.sfiec.org.br/</span>
+                        </div>
+                        <div class="system-actions">
+                            <button class="btn btn-primary">
+                                <i class="fas fa-external-link-alt"></i> Acessar
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="system-item">
+                        <div class="system-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="system-info">
+                            <h4>Email Corporativo</h4>
+                            <p>Sistema de email da empresa</p>
+                            <span class="system-url">https://mail.sfiec.org.br/</span>
+                        </div>
+                        <div class="system-actions">
+                            <button class="btn btn-primary">
+                                <i class="fas fa-external-link-alt"></i> Acessar
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="system-item">
+                        <div class="system-icon">
+                            <i class="fas fa-cloud"></i>
+                        </div>
+                        <div class="system-info">
+                            <h4>Nextcloud</h4>
+                            <p>Armazenamento em nuvem corporativo</p>
+                            <span class="system-url">https://cloud.sfiec.org.br/</span>
+                        </div>
+                        <div class="system-actions">
+                            <button class="btn btn-primary">
+                                <i class="fas fa-external-link-alt"></i> Acessar
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="system-item">
+                        <div class="system-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <div class="system-info">
+                            <h4>Sophos Central</h4>
+                            <p>Portal de gerenciamento de segurança</p>
+                            <span class="system-url">https://central.sophos.com/</span>
+                        </div>
+                        <div class="system-actions">
+                            <button class="btn btn-primary">
+                                <i class="fas fa-external-link-alt"></i> Acessar
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Login Modal -->
+    <div id="loginModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Controle de Acesso</h3>
+                <button class="modal-close">&times;</button>
+            </div>
+            <div class="modal-body">
+                <form id="loginForm">
+                    <div class="form-group">
+                        <label for="username">Usuário:</label>
+                        <input type="text" id="username" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="password">Senha:</label>
+                        <input type="password" id="password" required>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block">Entrar</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
